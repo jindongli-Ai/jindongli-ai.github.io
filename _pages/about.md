@@ -66,9 +66,9 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
         <b>EMNLP (findings)</b> (CCF-B, CAAI-A, THCPL-A)  
         <span style="color:#FF6969;">[2026]</span><br>
         <b>ECML-PKDD</b> (CCF-B) 
-        <span style="color:#FF6969;">[2023]</span><br>
-        <b>ECML-PKDD</b> (CCF-B) 
         <span style="color:#FF6969;">[2025]</span><br>
+        <b>ECML-PKDD</b> (CCF-B) 
+        <span style="color:#FF6969;">[2023]</span><br>
         <b>ICML Workshop</b> 
         <span style="color:#FF6969;">[2026]</span><br>
         <b>AAAI Bridge</b> 
@@ -82,6 +82,8 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
         <span style="color:#FF6969;">[2025]</span><br>
       </td>
       <td>
+        <b>AAAI</b> (CCF-A)  
+        <span style="color:#FF6969;">[2027]</span><br>
         <b>AAAI</b> (CCF-A)  
         <span style="color:#FF6969;">[2026]</span><br>
         <b>EMNLP (findings)</b> (CCF-B, CAAI-A, THCPL-A)  
