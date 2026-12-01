@@ -90,7 +90,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
         <span style="color:#FF6969;">[2026]</span><br>
         <b>IJCAI</b> (CCF-A) 
         <span style="color:#FF6969;">[2024]</span><br>
-        <b>WCCI (IJCNN)</b> (CCF-C, THCPL-B) 
+        <b>IJCNN</b> (CCF-C, THCPL-B) 
         <span style="color:#FF6969;">[2026]</span><br>
       </td>
     </tr>
