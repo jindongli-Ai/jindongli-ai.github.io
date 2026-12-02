@@ -269,6 +269,16 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 
 
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
+  <img src="/images/2027_AAAI_SHPO.png" alt="SHPO" width="250">
+  <div>
+    [10] <b style="color: #0A1624;">Step-Level Hyperbolic Preference Optimization for Large Language Models</b><br>
+    Zihao Liu, <b>Jindong Li</b>, Menglin Yang+.<br>
+    <i>Association for the Advancement of Artificial Intelligence Conference (<span style="color:#FF8686;">AAAI, CCF-A</span>), 2027.</i><br>
+  </div>
+</div>
+
+
+<div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2026_EMNLP_FCPRAG.png" alt="FCPRAG" width="250">
   <div>
     [7] <b style="color: #0A1624;">FCPRAG: Fusion-Controller Parametric Retrieval-Augmented Generation for Stable Multi-Passage LoRA Injection</b><br>
@@ -307,8 +317,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2026_AAAI_CLIPXpert.png" alt="CLIPXpert" width="250">
   <div>
-    [10] <b style="color: #0A1624;">Beyond Retraining: Training-Free Unknown Class Filtering for Source-Free Open Set Domain Adaptation of Vision–Language Models
-</b><br>
+    [10] <b style="color: #0A1624;">Beyond Retraining: Training-Free Unknown Class Filtering for Source-Free Open Set Domain Adaptation of Vision–Language Models</b><br>
     Yongguang Li, <b>Jindong Li</b>, Qi Wang+, Qianli Xing, Runliang Niu, Shengsheng Wang, Menglin Yang.<br>
     <i>Association for the Advancement of Artificial Intelligence Conference (<span style="color:#FF8686;">AAAI, CCF-A</span>), 2026.</i><br>
     <a href="https://ojs.aaai.org/index.php/AAAI/article/view/39495">AAAI</a> | <a href="https://arxiv.org/abs/2504.14224">arXiv</a>
