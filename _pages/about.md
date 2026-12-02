@@ -52,7 +52,9 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
       <td>1st author <br>(including co-first)</td>
       <td>
         <b>TPAMI</b> (CCF-A, IF≈20)  
-        <span style="color:#FF6969;">[2026 ×2]</span><br>
+        <span style="color:#FF6969;">[2026.05]</span><br>
+        <b>TPAMI</b> (CCF-A, IF≈20)  
+        <span style="color:#FF6969;">[2026.08]</span><br>
         <b>Neural Networks</b> (NN, CCF-B)  
         <span style="color:#FF6969;">[2026]</span><br>
         <b>TGINA</b>
