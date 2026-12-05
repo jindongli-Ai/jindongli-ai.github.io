@@ -17,7 +17,7 @@ Hello! I am currently a 2nd-year PhD student at AI Thrust, The Hong Kong Univers
 <font color="#0070C0">I am also a Research Intern at AI² Robotics (X-Lab), focusing on Embodied Intelligence and Vision-Language-Action (VLA) models.</font>
 <br>
 My research interests include Machine Learning (ML) and Deep Learning (DL), with a focus on:
-- Large Language Models (LLMs) ***<font color="#7C3AED">(Seeking Collaborators)</font>***
+- Large Language Models (LLMs) ***<font color="#0070C0">(Seeking Collaborators)</font>***
   -  Memory, RAG, Skill-related
   -  Reasoning (Latent Reasoning, Symbolic Reasoning)
   -  Self-Evolving
@@ -26,7 +26,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
   -  Safety (Jailbreak)
   -  others
 - Multimodal Learning (MM)
-- Vision-Language-Action model (VLA), Embodied Intelligence, World Model ***<font color="#7C3AED">(Seeking Collaborators)</font>***
+- Vision-Language-Action model (VLA), Embodied Intelligence, World Model ***<font color="#0070C0">(Seeking Collaborators)</font>***
 - Electronic Design Automation (EDA) 
 - Geometric Learning with LLM, Geometric Foundation Model, Geometric Alignment
 - Graph Learning (GNNs)
