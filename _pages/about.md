@@ -301,7 +301,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
   <img src="/images/2027_ICLR_DeSPO.png" alt="CosPlay" width="250">
   <div>
     [9] <b style="color: #0A1624;">DeSPO: Decoupling Rollout Budget from Set-Valuation Horizon in Policy Optimization</b><br>
-    Yang Yang, boyun Xu, Zining Zhong, <b>Jindong Li</b>, Hao Fu, Bowen Tian, Jiemin Wu, Menglin Yang, Yutao Yue+.<br>
+    Yang Yang, Boyun Xu, Zining Zhong, <b>Jindong Li</b>, Hao Fu, Bowen Tian, Jiemin Wu, Menglin Yang, Yutao Yue+.<br>
     <i> International Conference on Learning Representations (<span style="color:#FF8686;">ICLR, CCF-A</span>), 2027.</i><br>
   </div>
 </div>
