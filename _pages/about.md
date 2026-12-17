@@ -286,6 +286,19 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 </div>
 
 
+<p align="center"><b><i><font color="#7C3AED">(b) LLM/Agent Memory/RAG/Self-Evolving</font></i></b></p>
+
+<div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
+  <img src="/images/2027_ICLR_CoSPlay.png" alt="CosPlay" width="250">
+  <div>
+    [5] <b style="color: #0A1624;">CoSPlay: Cooperative Self-Play at Test-Time with Self-Generated Code and Unit Test</b><br>
+    Zhangyi Hu*, Chenhui Liu*, Tian Huang*, <b>Jindong Li</b>, Yang Yang, Jiemin Wu, Zining Zhong, Menglin Yang, Yutao Yue+.<br>
+    <i> International Conference on Learning Representations (<span style="color:#FF8686;">ICLR, CCF-A</span>), 2027.</i><br>
+    <a href="https://arxiv.org/abs/2605.23491">arXiv</a> | <a href="https://github.com/sanae-ai/CoSPlay">GitHub</a> | <a href="https://huggingface.co/datasets/yomi017/CosPlay">HuggingFace</a>
+  </div>
+</div>
+
+
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2026_EMNLP_FCPRAG.png" alt="FCPRAG" width="250">
   <div>
@@ -508,17 +521,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 
 
 
-<p align="center"><b><i><font color="#7C3AED">(b) LLM/Agent Memory/RAG/Self-Evolving</font></i></b></p>
 
-<div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
-  <img src="/images/2026_arXiv_CoSPlay.png" alt="CosPlay" width="250">
-  <div>
-    [5] <b style="color: #0A1624;">CoSPlay: Cooperative Self-Play at Test-Time with Self-Generated Code and Unit Test</b><br>
-    Zhangyi Hu*, Chenhui Liu*, Tian Huang*, <b>Jindong Li</b>, Yang Yang, Jiemin Wu, Zining Zhong, Menglin Yang, Yutao Yue+.<br>
-    <i>arXiv Preprint, 2026.</i><br>
-    <a href="https://arxiv.org/abs/2605.23491">arXiv</a> | <a href="https://github.com/sanae-ai/CoSPlay">GitHub</a> | <a href="https://huggingface.co/datasets/yomi017/CosPlay">HuggingFace</a>
-  </div>
-</div>
 
 
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
