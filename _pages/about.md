@@ -286,12 +286,10 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 </div>
 
 
-<p align="center"><b><i><font color="#7C3AED">(b) LLM/Agent Memory/RAG/Self-Evolving</font></i></b></p>
-
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2027_ICLR_CoSPlay.png" alt="CosPlay" width="250">
   <div>
-    [5] <b style="color: #0A1624;">CoSPlay: Cooperative Self-Play at Test-Time with Self-Generated Code and Unit Test</b><br>
+    [8] <b style="color: #0A1624;">CoSPlay: Cooperative Self-Play at Test-Time with Self-Generated Code and Unit Test</b><br>
     Zhangyi Hu*, Chenhui Liu*, Tian Huang*, <b>Jindong Li</b>, Yang Yang, Jiemin Wu, Zining Zhong, Menglin Yang, Yutao Yue+.<br>
     <i> International Conference on Learning Representations (<span style="color:#FF8686;">ICLR, CCF-A</span>), 2027.</i><br>
     <a href="https://arxiv.org/abs/2605.23491">arXiv</a> | <a href="https://github.com/sanae-ai/CoSPlay">GitHub</a> | <a href="https://huggingface.co/datasets/yomi017/CosPlay">HuggingFace</a>
@@ -302,7 +300,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2026_EMNLP_FCPRAG.png" alt="FCPRAG" width="250">
   <div>
-    [8] <b style="color: #0A1624;">FCPRAG: Fusion-Controller Parametric Retrieval-Augmented Generation for Stable Multi-Passage LoRA Injection</b><br>
+    [9] <b style="color: #0A1624;">FCPRAG: Fusion-Controller Parametric Retrieval-Augmented Generation for Stable Multi-Passage LoRA Injection</b><br>
     Jinchang Zhu, <b>Jindong Li</b>, Yi Ding, Xiaojian Nie, Rong Fu, Shuangyang Song, Haowei He, Menglin Yang+.<br>
     <i>Empirical Methods in Natural Language Processing (<span style="color:#FF8686;">EMNLP (findings), CCF-B, CAAI-A, THCPL-A</span>), 2026.</i><br>
     <a href="https://aclanthology.org/2026.findings-emnlp.1473/">EMNLP</a> | <a href="https://arxiv.org/abs/2608.21750">arXiv</a> | <a href="https://github.com/ReinerBRO/FCPRAG">GitHub</a>
@@ -313,7 +311,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2026_arXiv_SRTJ.png" alt="SRTJ" width="250">
   <div>
-    [9] <b style="color: #0A1624;">SRTJ: Self-Evolving Rule-Driven Training-Free LLM Jailbreaking</b><br>
+    [10] <b style="color: #0A1624;">SRTJ: Self-Evolving Rule-Driven Training-Free LLM Jailbreaking</b><br>
     <b>Jindong Li*</b>, Ying Liu*, Yali Fu, Jinjing Zhu, Leyao Wang, Menglin Yang+, Rex Ying.<br>
     <i><span style="color:#FF8686;">ICML Workshop (AIWILD)</span>, 2026.</i><br>
     <a href="https://openreview.net/forum?id=iJ8t5nWrOM">OpenReview</a> | <a href="https://arxiv.org/abs/2605.00974">arXiv</a> | <a href="https://github.com/TheSolkatt/SRTJ">GitHub</a>
@@ -327,7 +325,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2024_IJCAI_ScreenAgent.png" alt="ScreenAgent" width="250">
   <div>
-    [10] <b style="color: #0A1624;">ScreenAgent: A Vision Language Model-driven Computer Control Agent</b><br>
+    [11] <b style="color: #0A1624;">ScreenAgent: A Vision Language Model-driven Computer Control Agent</b><br>
     Runliang Niu, <b>Jindong Li</b>, Shiqi Wang, Yali Fu, Xiyu Hu, Xueyuan Leng, He Kong, Yi Chang, Qi Wang+.<br>
     <i>International Joint Conference on Artificial Intelligence (<span style="color:#FF8686;">IJCAI, CCF-A</span>), 2024.</i><br>
     <a href="https://ijcai.org/proceedings/2024/711">IJCAI</a> | <a href="https://arxiv.org/abs/2402.07945">arXiv</a> | <a href="https://github.com/niuzaisheng/ScreenAgent">GitHub</a> | <a href="https://mp.weixin.qq.com/s/MNsRNr40vDqXdvoQ1_R-4Q">机器之心</a>
@@ -338,7 +336,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2026_AAAI_CLIPXpert.png" alt="CLIPXpert" width="250">
   <div>
-    [11] <b style="color: #0A1624;">Beyond Retraining: Training-Free Unknown Class Filtering for Source-Free Open Set Domain Adaptation of Vision–Language Models</b><br>
+    [12] <b style="color: #0A1624;">Beyond Retraining: Training-Free Unknown Class Filtering for Source-Free Open Set Domain Adaptation of Vision–Language Models</b><br>
     Yongguang Li, <b>Jindong Li</b>, Qi Wang+, Qianli Xing, Runliang Niu, Shengsheng Wang, Menglin Yang.<br>
     <i>Association for the Advancement of Artificial Intelligence Conference (<span style="color:#FF8686;">AAAI, CCF-A</span>), 2026.</i><br>
     <a href="https://ojs.aaai.org/index.php/AAAI/article/view/39495">AAAI</a> | <a href="https://arxiv.org/abs/2504.14224">arXiv</a>
@@ -349,7 +347,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2026_ESWA_CDBN.png" alt="CDBN" width="250">
   <div>
-    [12] <b style="color: #0A1624;">Data-Efficient CLIP-Powered Dual-Branch Networks for Source-Free Unsupervised Domain Adaptation</b><br>
+    [13] <b style="color: #0A1624;">Data-Efficient CLIP-Powered Dual-Branch Networks for Source-Free Unsupervised Domain Adaptation</b><br>
     Yongguang Li*, Yueqi Cao*, <b>Jindong Li</b>, Qi Wang, Shengsheng Wang+.<br>
     <i> Expert Systems With Applications (<span style="color:#FF8686;">ESWA, CCF-C, CAS Q1 (中科院1区), IF: 7~8</span>), 2026</i><br>
     <a href="https://doi.org/10.1016/j.eswa.2026.132075">ESWA</a> | <a href="https://arxiv.org/abs/2410.15811">arXiv</a> | <a href="https://github.com/ethanAiJLu/CDBN">GitHub</a>
@@ -363,7 +361,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2026_NN_HC-GLAD.png" alt="HC-GLAD" width="250">
   <div>
-    [13] <b style="color: #0A1624;">HC-GLAD: Dual Hyperbolic Contrastive Learning for Unsupervised Graph-Level Anomaly Detection</b><br>
+    [14] <b style="color: #0A1624;">HC-GLAD: Dual Hyperbolic Contrastive Learning for Unsupervised Graph-Level Anomaly Detection</b><br>
     Yali Fu*, <b>Jindong Li*</b>, Jiahong Liu, Qianli Xing, Qi Wang+, Irwin King.<br>
     <i>Neural Networks (<span style="color:#FF8686;">NN, CCF-B</span>), 2026.</i><br>
     <a href="https://doi.org/10.1016/j.neunet.2026.109009">Elsevier</a> | <a href="https://arxiv.org/abs/2407.02057">arXiv</a> | <a href="https://github.com/Yali-F/HC-GLAD">GitHub</a>
@@ -374,7 +372,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2023_SSRN_CANNON.png" alt="CANNON" width="250">
   <div>
-    [14] <b style="color: #0A1624;">No Fear of Representation Bias: Graph Contrastive Learning with Calibration and Fusion</b><br>
+    [15] <b style="color: #0A1624;">No Fear of Representation Bias: Graph Contrastive Learning with Calibration and Fusion</b><br>
     <b>Jindong Li</b>, Yixin Liu, Qianli Xing, Qi Wang+.<br>
     <i>Transactions on Graph Intelligence and Network Applications (<span style="color:#FF8686;">TGINA</span>), 2026.</i><br>
     <a href="https://www.sciltp.com/journals/tgina/articles/2611005700">TGINA</a> | <a href="https://github.com/jindongli-Ai/CANNON">GitHub</a>
@@ -385,7 +383,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2026_WCCI-IJCNN_HyGROVE.png" alt="HyGROVE" width="250">
   <div>
-    [15] <b style="color: #0A1624;">HyGROVE: Generative View Learning with Hypergraph Transformation for Unsupervised Graph-Level Anomaly Detection</b><br>
+    [16] <b style="color: #0A1624;">HyGROVE: Generative View Learning with Hypergraph Transformation for Unsupervised Graph-Level Anomaly Detection</b><br>
     Xiyu Hu, <b>Jindong Li</b>, Yali Fu, Qi Wang+.<br>
     <i>IEEE WCCI (IJCNN). (<span style="color:#FF8686;">IJCNN, CCF-C, THCPL-B</span>), 2026.</i><br>
     <a href="https://ieeexplore.ieee.org/abstract/document/11729453">IEEE</a>
@@ -396,7 +394,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2025_ECML-PKDD_GLADMamba.png" alt="GLADMamba" width="250">
   <div>
-    [16] <b style="color: #0A1624;">GLADMamba: Unsupervised Graph-Level Anomaly Detection Powered by Selective State Space Model</b><br>
+    [17] <b style="color: #0A1624;">GLADMamba: Unsupervised Graph-Level Anomaly Detection Powered by Selective State Space Model</b><br>
     Yali Fu*, <b>Jindong Li*</b>, Qi Wang+, Qianli Xing.<br>
     <i>European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (<span style="color:#FF8686;">ECML PKDD, CCF-B</span>), 2025.</i><br>
     <a href="https://link.springer.com/chapter/10.1007/978-3-032-05962-8_3">Springer</a> | <a href="https://arxiv.org/abs/2503.17903">arXiv</a> | <a href="https://github.com/Yali-F/GLADMamba">GitHub</a>
@@ -407,7 +405,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2023_ECML-PKDD_CVTGAD.png" alt="CVTGAD" width="250">
   <div>
-    [17] <b style="color: #0A1624;">CVTGAD: Simplified Transformer with Cross-View Attention for Unsupervised Graph-Level Anomaly Detection</b><br>
+    [18] <b style="color: #0A1624;">CVTGAD: Simplified Transformer with Cross-View Attention for Unsupervised Graph-Level Anomaly Detection</b><br>
     <b>Jindong Li</b>, Qianli Xing, Qi Wang+, Yi Chang.<br>
     <i>European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (<span style="color:#FF8686;">ECML PKDD, CCF-B</span>), 2023.</i><br>
     <a href="https://link.springer.com/chapter/10.1007/978-3-031-43412-9_11">Springer</a> | <a href="https://arxiv.org/abs/2405.02359">arXiv</a> | <a href="https://github.com/jindongli-Ai/CVTGAD">GitHub</a> 
@@ -435,7 +433,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2025_J-STAR_LCD-Net.png" alt="LCD-Net" width="250">
   <div>
-    [18] <b style="color: #0A1624;">LCD-Net: A Lightweight Remote Sensing Change Detection Network Combining Feature Fusion and Gating Mechanism</b><br>
+    [19] <b style="color: #0A1624;">LCD-Net: A Lightweight Remote Sensing Change Detection Network Combining Feature Fusion and Gating Mechanism</b><br>
     Wenyu Liu, <b>Jindong Li</b>, Haoji Wang, Run Tan, Yali Fu, Qichuan Tian+.<br>
     <i>IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing. (<span style="color:#FF8686;">J-STAR, JCR Q1</span>), 2025.</i><br>
     <a href="https://ieeexplore.ieee.org/document/10897814">IEEE</a> | <a href="https://github.com/WenyuLiu6/LCD-Net">GitHub</a> 
@@ -520,14 +518,10 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 </div>
 
 
-
-
-
-
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2026_arXiv_TurboEvolve.png" alt="TurboEvolve" width="250">
   <div>
-    [6] <b style="color: #0A1624;">TurboEvolve: Towards Fast and Robust LLM-Driven Program Evolution</b><br>
+    [5] <b style="color: #0A1624;">TurboEvolve: Towards Fast and Robust LLM-Driven Program Evolution</b><br>
     Yang Yang*, Zining Zhong*, <b>Jindong Li</b>, Jiemin Wu, Kaishen Yuan, Wenshuo Chen, Menglin Yang, Yutao Yue+.<br>
     <i>arXiv Preprint, 2026.</i><br>
     <a href="https://arxiv.org/abs/2604.18607">arXiv</a>
@@ -538,7 +532,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2025_arXiv_HyperbolicRAG.png" alt="HyperbolicRAG" width="250">
   <div>
-    [7] <b style="color: #0A1624;">HyperbolicRAG: Enhancing Retrieval-Augmented Generation with Hyperbolic Representations</b><br>
+    [6] <b style="color: #0A1624;">HyperbolicRAG: Enhancing Retrieval-Augmented Generation with Hyperbolic Representations</b><br>
     Linxiao Cao, Ruitao Wang, <b>Jindong Li</b>, Zhipeng Zhou, Menglin Yang+.<br>
     <i>arXiv Preprint, 2025.</i><br>
     <a href="https://arxiv.org/abs/2511.18808">arXiv</a>
@@ -549,7 +543,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2026_arXiv_StorySpark.png" alt="StorySpark" width="250">
   <div>
-    [8] <b style="color: #0A1624;">StorySpark: Module-wise Evolutionary Search for Story Premise Generation</b><br>
+    [7] <b style="color: #0A1624;">StorySpark: Module-wise Evolutionary Search for Story Premise Generation</b><br>
     Yang Yang, Zining Zhong, Qian Cao, <b>Jindong Li</b>, Boyun Xu, Kaishen Yuan, Menglin Yang, Yutao Yue+.<br>
     <i>arXiv Preprint, 2026.</i><br>
     <a href="https://arxiv.org/abs/2608.12336">arXiv</a> 
@@ -560,7 +554,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2026_arXiv_HyBIRD.png" alt="HyBRID" width="250">
   <div>
-    [9] <b style="color: #0A1624;">HyBIRD: Hyperbolic Bridge Retrieval and Diagnosis for Methodology Inspiration Retrieval</b><br>
+    [8] <b style="color: #0A1624;">HyBIRD: Hyperbolic Bridge Retrieval and Diagnosis for Methodology Inspiration Retrieval</b><br>
     Yang Yang, Boyun Xu, Hao Fu, <b>Jindong Li</b>, Zining Zhong, Bowen Tian, Jiemin Wu, Menglin Yang, Yutao Yue+.<br>
     <i>arXiv Preprint, 2026.</i><br>
     <a href="https://arxiv.org/abs/2606.28336">arXiv</a> 
@@ -571,7 +565,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2025_arXiv_Cogito.png" alt="Cogito" width="250">
   <div>
-    [10] <b style="color: #0A1624;">Cogito, ergo sum: A Neurobiologically-Inspired Cognition-Memory-Growth System for Code Generation</b><br>
+    [9] <b style="color: #0A1624;">Cogito, ergo sum: A Neurobiologically-Inspired Cognition-Memory-Growth System for Code Generation</b><br>
     Yanlong Li, <b>Jindong Li</b>, Qi Wang+, Menglin Yang, He Kong, Shengsheng Wang.<br>
     <i>arXiv Preprint, 2025.</i><br>
     <a href="https://arxiv.org/abs/2501.18653">arXiv</a> | <a href="https://github.com/doc0318/Cogito">GitHub</a> | <a href="https://techxplore.com/news/2025-02-neuro-ai-framework-reverse-code.html">TechXplore</a>
@@ -587,7 +581,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2025_arXiv_AL-GNN.png" alt="AL-GNN" width="250">
   <div>
-    [11] <b style="color: #0A1624;">AL-GNN: Privacy-Preserving and Replay-Free Continual Graph Learning via Analytic Learning</b><br>
+    [10] <b style="color: #0A1624;">AL-GNN: Privacy-Preserving and Replay-Free Continual Graph Learning via Analytic Learning</b><br>
     Xuling Zhang, <b>Jindong Li</b>, Yifei Zhang, Menglin Yang+.<br>
     <i>arXiv Preprint, 2025.</i><br>
     <a href="https://arxiv.org/abs/2512.18295">arXiv</a>
@@ -598,7 +592,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2024_arXiv_FANFOLD.png" alt="FANFOLD" width="250">
   <div>
-    [12] <b style="color: #0A1624;">FANFOLD: Graph Normalization Flows-driven Asymmetric Network for Unsupervised Graph-Level Anomaly Detection</b><br>
+    [11] <b style="color: #0A1624;">FANFOLD: Graph Normalization Flows-driven Asymmetric Network for Unsupervised Graph-Level Anomaly Detection</b><br>
     Rui Cao*, Shijie Xue*, <b>Jindong Li*</b>, Qianli Xing, Qi Wang+, Yi Chang.<br>
     <i>arXiv Preprint, 2024.</i><br>
     <a href="https://arxiv.org/abs/2407.00383">arXiv</a> | <a href="https://github.com/Goldenhorns/FANFOLD">GitHub</a>
@@ -613,7 +607,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 <div style="display: flex; align-items: center; gap: 15px;margin-bottom: 20px;">
   <img src="/images/2023_arXiv_DIPR.png" alt="DIPR" width="250">
   <div>
-    [13] <b style="color: #0A1624;">DIRP: Efficient Point Cloud Registration via Dynamic Iteration</b><br>
+    [12] <b style="color: #0A1624;">DIRP: Efficient Point Cloud Registration via Dynamic Iteration</b><br>
     Yang Ai, Qiang Bai, , <b>Jindong Li</b>, Xi Yang+.<br>
     <i>arXiv Preprint, 2023.</i><br>
     <a href="https://arxiv.org/abs/2312.02877v2">arXiv</a> | <a href="https://github.com/Ruye-aa/DIPR">GitHub</a>
