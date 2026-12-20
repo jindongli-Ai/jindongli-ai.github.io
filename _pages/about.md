@@ -676,7 +676,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
 - Reviewer, International Conference on Computer Vision (CVPR, CCF-A)
 - Reviewer, International World Wide Web Conference (WWW, CCF-A)
 - Reviewer, ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD, CCF-A)
-
+- Reviewer, ACL Rolling Review (ARR: ACL, EMNLP, NAACL, COLING, etc)
 
 
 
