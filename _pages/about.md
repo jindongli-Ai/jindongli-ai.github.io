@@ -11,7 +11,7 @@ redirect_from:
 I obtained a Master's degree in Computer Science and Technology from the School of Artificial Intelligence at JLU, and
 -->
 
-Hello! I am currently a 2nd-year PhD student at AI Thrust, The Hong Kong University of Science and Technology ([HKUST-GZ](https://www.hkust-gz.edu.cn/)), under the supervision of Prof. [Menglin Yang](https://yangmenglinsite.github.io/) and Prof. [Hui Xiong](https://scholar.google.com/citations?hl=zh-CN&user=cVDF1tkAAAAJ) (Fellow of ACM, AAAS, AAAI and IEEE). 
+Hello! I am Jindong Li (李金栋). I am currently a 2nd-year PhD student at AI Thrust, The Hong Kong University of Science and Technology ([HKUST-GZ](https://www.hkust-gz.edu.cn/)) 香港科技大学（广州）, under the supervision of Prof. [Menglin Yang](https://yangmenglinsite.github.io/) and Prof. [Hui Xiong](https://scholar.google.com/citations?hl=zh-CN&user=cVDF1tkAAAAJ) (Fellow of ACM, AAAS, AAAI and IEEE). 
 
 
 <font color="#007434">I am also a Research Intern at AI² Robotics (X-Lab), focusing on Embodied Intelligence and Vision-Language-Action (VLA) models.</font>
