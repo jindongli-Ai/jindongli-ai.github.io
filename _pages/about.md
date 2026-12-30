@@ -531,7 +531,7 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
   <img src="/images/2026_arXiv_Survey_Agent-Workflow.png" alt="Agent-Workflow-Survey" width="250">
   <div>
     [4] <b style="color: #0A1624;">Agent Workflows: Architecture, Frameworks, and Optimization</b><br>
-    Yuyang Cheng, Yijin Wang, Changwei Peng, <b>Jindong Li</b>, Chenwei Xu, Shang Sun, Jiacheng Xian, Regina Zhang, Bo Xiong, Jiahong Liu, Yong Zhao, Menglin Yang, Irwin King.<br>
+    Yuyang Cheng*, Yijin Wang*, Changwei Peng*, <b>Jindong Li</b>, Chenwei Xu, Shang Sun, Jiacheng Xian, Regina Zhang, Bo Xiong, Jiahong Liu, Yong Zhao, Menglin Yang, Irwin King.<br>
     <i>arXiv Preprint, 2026.</i><br>
     <a href="https://arxiv.org/abs/2612.03811">arXiv</a> | 
     <a href="https://github.com/digailab/agent-workflows-survey">GitHub</a> | 
