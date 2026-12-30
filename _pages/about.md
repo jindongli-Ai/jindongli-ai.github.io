@@ -97,6 +97,8 @@ My research interests include Machine Learning (ML) and Deep Learning (DL), with
     <tr>
       <td>3rd author</td>
       <td>
+        <b>TKDE</b> (CCF-A) 
+        <span style="color:#FF6969;">[2026]</span><br>
         <b>ESWA</b> (CCF-C, CAS Q1 (中科院1区), IF: 7~8) 
         <span style="color:#FF6969;">[2026]</span>
       </td>
